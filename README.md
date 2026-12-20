@@ -69,6 +69,14 @@ I am eager to contribute to innovative projects, learn from experienced teams, a
 - Internship or full-time opportunities
 - Projects to collaborate and learn
 
+---
+
+## 🚀 Certification
+
+- AI Foundation, TCS ION
+- Generative AI, IBM (offered through Coursera)
+- SQL and Python, Hacker Rank
+
 Let's connect and explore how we can work together!
 
 
