@@ -30,7 +30,7 @@ I am a passionate and detail-oriented fresher seeking entry-level opportunities 
 - **AI & ML:**  
   Artificial Intelligence, Machine Learning, Prompt Engineering
 
-- **Data Visualisation:** 
+- **Data Visualisation:**  
   Microsoft Excel, Power BI
   
 - **AI Tools:**  
