@@ -25,25 +25,22 @@ Here are some ideas to get you started:
 I am a passionate and detail-oriented fresher seeking entry-level opportunities in software development. My proficiency covers:
 
 - **Languages & Web:**  
-  Python, SQL,HTML,CSS
-
-- **Frontend:**  
-  React.js
-
-- **Backend & Frameworks:**  
-  Node.js, Express.js
-
-  **AI Tools:**  
-  Claude Code, OpenAI Codex
-
-- **Databases:**  
-  MySQL, MongoDB
+  Python, SQL
 
 - **AI & ML:**  
   Artificial Intelligence, Machine Learning, NumPy, pandas
 
+- **Data Visualisation:**  
+  Microsoft Excel, Power Bi
+  
+- **AI Tools:**  
+  Claude Code, OpenAI Codex
+
+- **Operating System & Networking:**  
+  Linux, Git/GitHub, Networking Fundamental
+
 - **Cloud:**  
-  Microsoft Azure
+  Microsoft Azure, AWS Basics,
 
 I am eager to contribute to innovative projects, learn from experienced teams, and continuously grow as a developer.
 
@@ -57,13 +54,12 @@ I am eager to contribute to innovative projects, learn from experienced teams, a
 
 ## ⚡ Skills
 
-- Python, SQL, HTML, CSS
-- React.js, Node.js, Express.js
+- Python, SQL
 - Claude Code, OpenAI Codex
-- MySQL, MongoDB
-- Artificial Intelligence, Machine Learning
+- Artificial Intelligence, Machine Learning, Generative AI
 - NumPy, pandas
-- Microsoft Azure
+- Linux, Git/GitHub, Networking Fundamental
+- Microsoft Azure, AWS
 
 ---
 
