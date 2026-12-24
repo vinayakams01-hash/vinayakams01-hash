@@ -53,7 +53,7 @@ I am eager to contribute to innovative projects, learn from experienced teams, a
 
 - Python, SQL
 - Claude Code, OpenAI Codex
-- Artificial Intelligence, Machine Learning, Prompt Engineering, REST API 
+- Artificial Intelligence, Machine Learning, Prompt Engineering, REST API, JSON
 - NumPy, Pandas, VS Code
 - Linux, Git/GitHub, Networking Fundamental
 
