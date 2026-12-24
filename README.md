@@ -28,7 +28,7 @@ I am a passionate and detail-oriented fresher seeking entry-level opportunities 
   Python, SQL
 
 - **AI & ML:**  
-  Artificial Intelligence, Machine Learning, Prompt Engineering, Large Language Models, REST APIs
+  Artificial Intelligence, Machine Learning, Prompt Engineering, REST APIs, JSON
 
 - **Data Visualisation:**  
   Microsoft Excel, Power BI
@@ -38,9 +38,6 @@ I am a passionate and detail-oriented fresher seeking entry-level opportunities 
 
 - **Operating System & Networking:**  
   Linux, Git/GitHub, Networking Fundamental
-
-- **Cloud:**  
-  Microsoft Azure, AWS Basics
 
 I am eager to contribute to innovative projects, learn from experienced teams, and continuously grow as a developer.
 
@@ -56,10 +53,9 @@ I am eager to contribute to innovative projects, learn from experienced teams, a
 
 - Python, SQL
 - Claude Code, OpenAI Codex
-- Artificial Intelligence, Machine Learning, Prompt Engineering, Large Language Models, REST API 
+- Artificial Intelligence, Machine Learning, Prompt Engineering, REST API 
 - NumPy, Pandas, VS Code
 - Linux, Git/GitHub, Networking Fundamental
-- Microsoft Azure, AWS
 
 ---
 
