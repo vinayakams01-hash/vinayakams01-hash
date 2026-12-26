@@ -56,6 +56,7 @@ I am eager to contribute to innovative projects, learn from experienced teams, a
 
 - Python, SQL
 - Rest API, HTTP, HTTPS, CRUD Operations, JSON
+- GET, POST, PUT, PATCH, DELETE, 200, 201, 400, 401, 403, 404, 500.
 - Claude Code, OpenAI Codex, Copilot
 - Artificial Intelligence, Machine Learning
 - NumPy, Pandas, VS Code
