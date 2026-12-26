@@ -24,20 +24,23 @@ Here are some ideas to get you started:
 
 I am a passionate and detail-oriented fresher seeking entry-level opportunities in software development. My proficiency covers:
 
-- **Languages & Web:**  
+- **Programming Language:**  
   Python, SQL
 
+- **API & Web Services:**  
+  Rest API, HTTP, HTTPS, CRUD Operations, JSON
+
 - **AI & ML:**  
-  Artificial Intelligence, Machine Learning, Prompt Engineering, REST APIs, JSON
+  Artificial Intelligence, Machine Learning
 
 - **Data Visualisation:**  
   Microsoft Excel, Power BI
   
 - **AI Tools:**  
-  Claude Code, OpenAI Codex
+  Claude Code, OpenAI Codex, Copilot
 
-- **Operating System & Networking:**  
-  Linux, Git/GitHub, Networking Fundamental
+- **Version control & Operating System:**  
+  Git/GitHub, Linux
 
 I am eager to contribute to innovative projects, learn from experienced teams, and continuously grow as a developer.
 
@@ -52,10 +55,11 @@ I am eager to contribute to innovative projects, learn from experienced teams, a
 ## ⚡ Skills
 
 - Python, SQL
-- Claude Code, OpenAI Codex
-- Artificial Intelligence, Machine Learning, Prompt Engineering, REST API, JSON
+- Rest API, HTTP, HTTPS, CRUD Operations, JSON
+- Claude Code, OpenAI Codex, Copilot
+- Artificial Intelligence, Machine Learning
 - NumPy, Pandas, VS Code
-- Linux, Git/GitHub, Networking Fundamental
+- Linux, Git/GitHub
 
 ---
 
